@@ -1,0 +1,188 @@
+{
+  "register": [
+    {
+      "username": "Prajwal",
+      "email": "mysofficeuse@gmail.com",
+      "password": "1234",
+      "phone": "7483526212",
+      "age": "23",
+      "gender": "Male",
+      "id": "I81xFNEs_7c"
+    },
+    {
+      "username": "Ruthu",
+      "email": "ruthu@gmail.com",
+      "password": "1234",
+      "phone": "9876543210",
+      "age": "22",
+      "gender": "Female",
+      "id": "yiKLCqsyrjc"
+    }
+  ],
+  "members": [
+    {
+      "memberName": "Sakshi",
+      "memberPlan": "Basic",
+      "totalFee": 1000,
+      "amountPaid": 500,
+      "joinedOn": "7/7/2026",
+      "id": "XPrv03CJQ-g"
+    },
+    {
+      "memberName": "Ashish Kumar",
+      "memberPlan": "Premium",
+      "totalFee": 2000,
+      "amountPaid": 1000,
+      "joinedOn": "7/7/2026",
+      "id": "_xlGoLCKqHg"
+    },
+    {
+      "memberName": "Chetan",
+      "memberPlan": "Premium",
+      "totalFee": 2000,
+      "amountPaid": 1500,
+      "joinedOn": "7/8/2026",
+      "id": "IZSa1yJanyg"
+    }
+  ],
+  "payments": [
+    {
+      "memberId": "XPrv03CJQ-g",
+      "memberName": "Sakshi",
+      "type": "Payment",
+      "description": "Initial Payment",
+      "amount": 500,
+      "transaction": "7/7/2026, 11:34:17 AM",
+      "id": "w2lIrkTzaTo"
+    },
+    {
+      "memberId": "_xlGoLCKqHg",
+      "memberName": "Ashish Kumar",
+      "type": "Payment",
+      "description": "Initial Payment",
+      "amount": 500,
+      "transaction": "7/7/2026, 12:54:57 PM",
+      "id": "UOPFhsODTbo"
+    },
+    {
+      "memberId": "_xlGoLCKqHg",
+      "memberName": "Ashish Kumar",
+      "type": "Payment",
+      "description": "Membership Payment",
+      "amount": 500,
+      "transaction": "7/7/2026, 12:55:06 PM",
+      "id": "FSkPKJwqd4k"
+    },
+    {
+      "memberId": "_xlGoLCKqHg",
+      "memberName": "Ashish Kumar",
+      "type": "Refund",
+      "description": "Amount Refunded",
+      "amount": 500,
+      "transaction": "7/7/2026, 12:55:20 PM",
+      "id": "seKcGOMEHfE"
+    },
+    {
+      "memberId": "_xlGoLCKqHg",
+      "memberName": "Ashish Kumar",
+      "type": "Payment",
+      "description": "Membership Payment",
+      "amount": 1498,
+      "transaction": "7/7/2026, 1:19:42 PM",
+      "id": "e1ipxZUn7jQ"
+    },
+    {
+      "memberId": "_xlGoLCKqHg",
+      "memberName": "Ashish Kumar",
+      "type": "Payment",
+      "description": "Membership Payment",
+      "amount": 2,
+      "transaction": "7/7/2026, 1:24:02 PM",
+      "id": "4wZI5aaGGhE"
+    },
+    {
+      "memberId": "_xlGoLCKqHg",
+      "memberName": "Ashish Kumar",
+      "type": "Refund",
+      "description": "Amount Refunded",
+      "amount": 500,
+      "transaction": "7/7/2026, 1:24:11 PM",
+      "id": "7mBBP1KHq14"
+    },
+    {
+      "memberId": "_xlGoLCKqHg",
+      "memberName": "Ashish Kumar",
+      "type": "Payment",
+      "description": "Membership Payment",
+      "amount": 200,
+      "transaction": "7/7/2026, 1:24:18 PM",
+      "id": "x0QwpezvURQ"
+    },
+    {
+      "memberId": "IZSa1yJanyg",
+      "memberName": "Chetan",
+      "type": "Payment",
+      "description": "Initial Payment",
+      "amount": 1500,
+      "transaction": "7/8/2026, 11:27:15 AM",
+      "id": "9Dh9JkNDUHM"
+    },
+    {
+      "memberId": "_xlGoLCKqHg",
+      "memberName": "Ashish Kumar",
+      "type": "Refund",
+      "description": "Amount Refunded",
+      "amount": 700,
+      "transaction": "15/7/2026, 5:42:38 pm",
+      "id": "hqWIDcJg44U"
+    }
+  ],
+  "ptRequest": [
+    {
+      "memberId": "Chetan - IZSa1yJanyg",
+      "trainerPreference": "Strength Training",
+      "slot": "Night [7-9 PM]",
+      "goal": "Weight Gain",
+      "status": "APPROVED",
+      "date": "7/8/2026",
+      "id": "pMlxYxIp35k"
+    },
+    {
+      "memberId": "Sakshi - XPrv03CJQ-g",
+      "trainerPreference": "Strength Training",
+      "slot": "Night [7-9 PM]",
+      "goal": "Weight Gain",
+      "status": "REJECT",
+      "date": "7/8/2026",
+      "id": "Fa1VaOqYcio"
+    },
+    {
+      "memberId": "Ashish Kumar - _xlGoLCKqHg",
+      "trainerPreference": "Weight Loss",
+      "slot": "Afternoon [12-2 PM]",
+      "goal": "Fat loss",
+      "status": "APPROVED",
+      "date": "7/8/2026",
+      "id": "af_G4B-Z958"
+    },
+    {
+      "memberId": "Chetan - IZSa1yJanyg",
+      "trainerPreference": "",
+      "slot": "Evening [6-8 PM]",
+      "goal": "Weight Gain",
+      "status": "REJECT",
+      "date": "9/7/2026",
+      "id": "eqNPIjPlvlA"
+    },
+    {
+      "memberId": "Ashish Kumar - _xlGoLCKqHg",
+      "trainerPreference": "Yoga",
+      "slot": "Morning [6-8 AM]",
+      "goal": "Stay fit",
+      "status": "PENDING",
+      "date": "15/7/2026",
+      "id": "83OXKDkAWAY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
